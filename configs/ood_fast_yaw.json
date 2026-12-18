@@ -1,0 +1,238 @@
+{
+  "seed": 43,
+  "output_path": "/work/zhanghc/swm/PhaseWrap_Bubble/sim_data/ood_fast_yaw",
+  "duration_s": 5.0,
+  "sample_rate": 24000,
+  "trajectory_hz": 125,
+  "rir_update_hz": 25,
+  "n_samples": {
+    "train": 0,
+    "val": 0,
+    "test": 300
+  },
+  "resume": false,
+  "max_scene_attempts": 500,
+  "max_snr_scene_retries": 5,
+  "array": {
+    "mic_positions_local_m": [
+      [
+        -0.1225,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0875,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0525,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0175,
+        0.0,
+        0.0
+      ],
+      [
+        0.0175,
+        0.0,
+        0.0
+      ],
+      [
+        0.0525,
+        0.0,
+        0.0
+      ],
+      [
+        0.0875,
+        0.0,
+        0.0
+      ],
+      [
+        0.1225,
+        0.0,
+        0.0
+      ]
+    ],
+    "save_mic_indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "target_mic_index": 0
+  },
+  "bubble": {
+    "radius_m": 1.0,
+    "distance_metric": "xy",
+    "min_device_distance_m": 0.3
+  },
+  "people": {
+    "inside_min": 0,
+    "inside_max": 2,
+    "outside_min": 1,
+    "outside_max": 2,
+    "inside_distance_m": [
+      0.35,
+      0.95
+    ],
+    "outside_distance_m": [
+      1.05,
+      3.0
+    ],
+    "min_person_separation_m": 0.3,
+    "source_height_offset_m": [
+      -0.2,
+      0.2
+    ]
+  },
+  "room": {
+    "length_m": [
+      5,
+      8
+    ],
+    "width_m": [
+      5,
+      8
+    ],
+    "height_m": [
+      2.8,
+      3.6
+    ],
+    "wall_margin_m": 0.35,
+    "absorption": [
+      0.2,
+      0.7
+    ],
+    "sound_speed_m_s": 343
+  },
+  "motion_plan": {
+    "train": [
+      {
+        "type": "linear",
+        "weight": 1.0,
+        "params": {
+          "speed_m_s": 0.1,
+          "path_length_m": 0.5,
+          "heading_mode": "random",
+          "heading_deg": 0,
+          "yaw_deg": 0,
+          "source_mode": "fixed_world",
+          "bubble_events": {
+            "entry_source_count": 0,
+            "exit_source_count": 0,
+            "max_crossings_per_source": 1,
+            "boundary_margin_m": 0.02
+          }
+        }
+      }
+    ],
+    "val": [
+      {
+        "type": "linear",
+        "weight": 1.0,
+        "params": {
+          "speed_m_s": 0.1,
+          "path_length_m": 0.5,
+          "heading_mode": "random",
+          "heading_deg": 0,
+          "yaw_deg": 0,
+          "source_mode": "fixed_world",
+          "bubble_events": {
+            "entry_source_count": 0,
+            "exit_source_count": 0,
+            "max_crossings_per_source": 1,
+            "boundary_margin_m": 0.02
+          }
+        }
+      }
+    ],
+    "test": [
+      {
+        "type": "linear",
+        "weight": 1.0,
+        "params": {
+          "speed_m_s": 0.4,
+          "path_length_m": 2.0,
+          "heading_mode": "random",
+          "heading_deg": 0,
+          "yaw_deg": 45,
+          "source_mode": "fixed_world",
+          "bubble_events": {
+            "entry_source_count": 0,
+            "exit_source_count": 0,
+            "max_crossings_per_source": 1,
+            "boundary_margin_m": 0.02
+          }
+        }
+      }
+    ]
+  },
+  "reserved_motion_specs": {
+    "radial": {
+      "reference_source": 0,
+      "radial_direction": "inward"
+    },
+    "orbit": {
+      "reference_source": 0,
+      "orbit_radius_m": 1,
+      "orbit_direction": "ccw"
+    },
+    "arc": {
+      "arc_radius_m": 1,
+      "turn_direction": "left"
+    },
+    "waypoint": {
+      "num_waypoints": 3,
+      "min_turn_radius_m": 0.5
+    }
+  },
+  "speech_manifest": "valid_speech.json",
+  "noise_manifest": "WHAM_split_real.json",
+  "noise_root": "../../datasets/SoundBubble_Syn/wham_noise",
+  "audio": {
+    "noise_probability": 0.5,
+    "source_peak_range": [
+      0.5,
+      0.9
+    ],
+    "noise_peak_range": [
+      0.05,
+      0.4
+    ],
+    "train_target_snr_db": [
+      -10,
+      5
+    ],
+    "eval_target_snr_db": [
+      -5,
+      5
+    ]
+  },
+  "renderer": {
+    "backend": "gpu",
+    "rir_seconds": 0.15,
+    "noise_rir_seconds": 0.2,
+    "noise_discard_samples": 2000,
+    "noise_room_dims_m": [
+      40,
+      60,
+      20
+    ],
+    "noise_source_position_m": [
+      20,
+      30,
+      8
+    ]
+  },
+  "generation": {
+    "gpu_ids": [
+      0
+    ],
+    "batch_size": 64,
+    "num_workers": 16
+  }
+}

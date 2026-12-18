@@ -1,0 +1,1602 @@
+{
+  "models": {
+    "F0_tiny_0p5cm": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.137490876663437,
+            "snri": 6.718533297138619,
+            "pesq": 1.985281728106312,
+            "stoi": 0.7889728110451953,
+            "decay": 24.182600393323256,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_0p5cm/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 5.351582351010092,
+            "snri": 6.813714581480012,
+            "pesq": 1.9554473558449414,
+            "stoi": 0.7881043589615868,
+            "decay": 23.930090983029444,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_0p5cm/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 5.247871884313914,
+            "snri": 6.780828504654077,
+            "pesq": 1.9600329463298505,
+            "stoi": 0.7891210673650305,
+            "decay": 21.889367207118443,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_0p5cm/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 5.24564837066248,
+        "sisdri_std": 0.08741661877354787,
+        "snri_mean": 6.771025461090903,
+        "snri_std": 0.039471035537005865,
+        "pesq_mean": 1.966920676760368,
+        "pesq_std": 0.013117496329206432,
+        "stoi_mean": 0.7887327457906043,
+        "stoi_std": 0.00044843988021783815,
+        "decay_mean": 23.334019527823713,
+        "decay_std": 1.0267117402533443,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.143530603967415,
+            "snri": 6.597070538852935,
+            "pesq": 1.9678984724878361,
+            "stoi": 0.7889612337805227,
+            "decay": 24.037405363625446,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_0p5cm/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 5.327953296422224,
+            "snri": 6.704890644146224,
+            "pesq": 1.9434235854582353,
+            "stoi": 0.7877421327924671,
+            "decay": 24.62335584917639,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_0p5cm/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 5.349908509346155,
+            "snri": 6.726440712351065,
+            "pesq": 1.93284348487854,
+            "stoi": 0.7872951266641899,
+            "decay": 22.531181087493895,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_0p5cm/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 5.273797469911931,
+        "sisdri_std": 0.09254764580434122,
+        "snri_mean": 6.676133965116741,
+        "snri_std": 0.056594289401773835,
+        "pesq_mean": 1.9480551809415372,
+        "pesq_std": 0.01468109434187795,
+        "stoi_mean": 0.7879994977457265,
+        "stoi_std": 0.0007041097311018334,
+        "decay_mean": 23.730647433431912,
+        "decay_std": 0.881239327749191,
+        "n_seeds": 3
+      },
+      "aperture_cm": 0.5,
+      "regime": "static"
+    },
+    "F0_tiny_1p0cm": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.6720993528778525,
+            "snri": 7.0771145665727,
+            "pesq": 2.0205161537132783,
+            "stoi": 0.795011494887924,
+            "decay": 27.84356368951434,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_1p0cm/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 5.919559944805636,
+            "snri": 7.260456598732615,
+            "pesq": 2.008981999888075,
+            "stoi": 0.7942682154424138,
+            "decay": 26.807636005586367,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_1p0cm/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 5.969253177872071,
+            "snri": 7.315261438122162,
+            "pesq": 2.013911935182718,
+            "stoi": 0.7982707874306715,
+            "decay": 25.68055353164673,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_1p0cm/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 5.8536374918518534,
+        "sisdri_std": 0.12996006124897613,
+        "snri_mean": 7.217610867809159,
+        "snri_std": 0.1018341809052767,
+        "pesq_mean": 2.0144700295946905,
+        "pesq_std": 0.004725306208446148,
+        "stoi_mean": 0.7958501659203364,
+        "stoi_std": 0.0017383272526104133,
+        "decay_mean": 26.77725107558248,
+        "decay_std": 0.8833065412558738,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.693748384216668,
+            "snri": 6.955474157932134,
+            "pesq": 2.0070898359208984,
+            "stoi": 0.796484899114591,
+            "decay": 27.970625536183107,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_1p0cm/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 5.950046359528378,
+            "snri": 7.140057992953548,
+            "pesq": 1.9856345548835483,
+            "stoi": 0.7959987312648973,
+            "decay": 27.812303776754614,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_1p0cm/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 5.923885014378108,
+            "snri": 7.237898061825679,
+            "pesq": 1.9766786129658038,
+            "stoi": 0.7941984328655952,
+            "decay": 25.28552124568394,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_1p0cm/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 5.855893252707719,
+        "sisdri_std": 0.11515011297867632,
+        "snri_mean": 7.1111434042371195,
+        "snri_std": 0.11709783787670258,
+        "pesq_mean": 1.9898010012567502,
+        "pesq_std": 0.012760096053496697,
+        "stoi_mean": 0.7955606877483611,
+        "stoi_std": 0.0009834949817644155,
+        "decay_mean": 27.022816852873888,
+        "decay_std": 1.2301526910505176,
+        "n_seeds": 3
+      },
+      "aperture_cm": 1.0,
+      "regime": "static"
+    },
+    "F0_tiny_2p0cm": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.949063869636952,
+            "snri": 7.511167226684292,
+            "pesq": 2.0771033787401745,
+            "stoi": 0.798697467598271,
+            "decay": 31.836667776806962,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_2p0cm/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.001457371173545,
+            "snri": 7.599280256657461,
+            "pesq": 2.049701762676974,
+            "stoi": 0.7963933919086054,
+            "decay": 32.79063522577965,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_2p0cm/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.342947135200867,
+            "snri": 7.670106440988871,
+            "pesq": 2.0471967977743883,
+            "stoi": 0.8003936363684726,
+            "decay": 30.49824774878366,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_2p0cm/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 6.097822792003789,
+        "sisdri_std": 0.17464388045709048,
+        "snri_mean": 7.5935179747768755,
+        "snri_std": 0.06501446700692956,
+        "pesq_mean": 2.0580006463971787,
+        "pesq_std": 0.013546327903824318,
+        "stoi_mean": 0.7984948319584496,
+        "stoi_std": 0.0016393667144294856,
+        "decay_mean": 31.708516917123422,
+        "decay_std": 0.9402400644871634,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.1102544961098655,
+            "snri": 7.382798389889221,
+            "pesq": 2.0652761850082095,
+            "stoi": 0.8011915595333547,
+            "decay": 31.242572689336065,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_2p0cm/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.185043734468187,
+            "snri": 7.522881746613557,
+            "pesq": 2.0340929404245505,
+            "stoi": 0.7997948510845869,
+            "decay": 32.37000258084376,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_2p0cm/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.216492405304542,
+            "snri": 7.513991866776577,
+            "pesq": 2.0165232097185575,
+            "stoi": 0.7979719412201571,
+            "decay": 30.038265394483293,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_tiny_2p0cm/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 6.170596878627531,
+        "sisdri_std": 0.044558254531003774,
+        "snri_mean": 7.473224001093118,
+        "snri_std": 0.06404347930418203,
+        "pesq_mean": 2.0386307783837725,
+        "pesq_std": 0.020160309685228434,
+        "stoi_mean": 0.7996527839460329,
+        "stoi_std": 0.001318236909553072,
+        "decay_mean": 31.21694688822104,
+        "decay_std": 0.9521001655379707,
+        "n_seeds": 3
+      },
+      "aperture_cm": 2.0,
+      "regime": "static"
+    },
+    "F0_1": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.807603841287264,
+            "snri": 7.623620519752445,
+            "pesq": 2.08047924906775,
+            "stoi": 0.7943021287377886,
+            "decay": 36.5672170364105,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_1/eval_150ep_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 5.985553258068712,
+            "snri": 7.6174420576548325,
+            "pesq": 2.064020007529266,
+            "stoi": 0.796139146735649,
+            "decay": 37.01290666541723,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_1/eval_150ep_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 5.991390091016752,
+            "snri": 7.607152826024579,
+            "pesq": 2.0226227805155133,
+            "stoi": 0.7901536752709917,
+            "decay": 35.9026101173004,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_1/eval_150ep_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 5.928182396790909,
+        "sisdri_std": 0.08529520576689358,
+        "snri_mean": 7.616071801143952,
+        "snri_std": 0.006792370050672674,
+        "pesq_mean": 2.0557073457041763,
+        "pesq_std": 0.02434019992108684,
+        "stoi_mean": 0.7935316502481431,
+        "stoi_std": 0.0025035568019402075,
+        "decay_mean": 36.49424460637604,
+        "decay_std": 0.4562041486358858,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.989038813194592,
+            "snri": 7.4468496159903115,
+            "pesq": 2.0408229357835235,
+            "stoi": 0.7948294962435213,
+            "decay": 35.22571409357203,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_1/eval_150ep_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.019482033016305,
+            "snri": 7.469302167023488,
+            "pesq": 2.0199577613044846,
+            "stoi": 0.7964230406712067,
+            "decay": 36.29955326926811,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_1/eval_150ep_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.063106991419005,
+            "snri": 7.509806036128911,
+            "pesq": 1.996574401308637,
+            "stoi": 0.7941712882030819,
+            "decay": 34.62326228687529,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_1/eval_150ep_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 6.023875945876635,
+        "sisdri_std": 0.03039740788333724,
+        "snri_mean": 7.47531927304757,
+        "snri_std": 0.026051639524167364,
+        "pesq_mean": 2.019118366132215,
+        "pesq_std": 0.01807413693624539,
+        "stoi_mean": 0.79514127503927,
+        "stoi_std": 0.0009453400825577445,
+        "decay_mean": 35.38284321657181,
+        "decay_std": 0.6933037022757449,
+        "n_seeds": 3
+      },
+      "aperture_cm": 3.5,
+      "regime": "static"
+    },
+    "F0_m0m2": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.671903008106409,
+            "snri": 7.954756585152253,
+            "pesq": 2.1631675039989124,
+            "stoi": 0.81653743298954,
+            "decay": 32.02162164968771,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_m0m2/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.868765074525822,
+            "snri": 8.07730860421705,
+            "pesq": 2.1503879220708404,
+            "stoi": 0.8207107544301031,
+            "decay": 31.57565062465173,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_m0m2/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.624780585778598,
+            "snri": 8.030317102459229,
+            "pesq": 2.099559098208716,
+            "stoi": 0.8103582604809371,
+            "decay": 30.087536029043914,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_m0m2/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 6.72181622280361,
+        "sisdri_std": 0.10567435651840237,
+        "snri_mean": 8.020794097276177,
+        "snri_std": 0.05048276976686828,
+        "pesq_mean": 2.137704841426156,
+        "pesq_std": 0.02747305010092915,
+        "stoi_mean": 0.81586881596686,
+        "stoi_std": 0.00425274964261499,
+        "decay_mean": 31.228269434461115,
+        "decay_std": 0.8269127585861998,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.697993993580431,
+            "snri": 7.832890649740842,
+            "pesq": 2.1095121609217404,
+            "stoi": 0.8113277500756411,
+            "decay": 31.24412790647856,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_m0m2/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.728603298891375,
+            "snri": 7.90864823715245,
+            "pesq": 2.1075359637667903,
+            "stoi": 0.8154706777070527,
+            "decay": 31.773239526006606,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_m0m2/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.799339069594666,
+            "snri": 7.8912189624725135,
+            "pesq": 2.079518034917499,
+            "stoi": 0.8133450241237637,
+            "decay": 30.589826457073233,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_m0m2/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 6.74197878735549,
+        "sisdri_std": 0.04244120542446955,
+        "snri_mean": 7.877585949788602,
+        "snri_std": 0.03239544503719223,
+        "pesq_mean": 2.098855386535343,
+        "pesq_std": 0.013697352894943324,
+        "stoi_mean": 0.8133811506354859,
+        "stoi_std": 0.0016915360245282924,
+        "decay_mean": 31.202397963186133,
+        "decay_std": 0.4840266274052615,
+        "n_seeds": 3
+      },
+      "aperture_cm": 7.0,
+      "regime": "static"
+    },
+    "F0_2": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.4624469104869435,
+            "snri": 7.904285567185689,
+            "pesq": 2.127671395820835,
+            "stoi": 0.8099713592648746,
+            "decay": 34.61066506932806,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_2/eval_150ep_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.593304356608603,
+            "snri": 7.989108188685377,
+            "pesq": 2.112253617729199,
+            "stoi": 0.8103024586790103,
+            "decay": 36.115272722601546,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_2/eval_150ep_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.547946208706325,
+            "snri": 8.019403368416912,
+            "pesq": 2.0802514068212714,
+            "stoi": 0.8043492141618597,
+            "decay": 33.18134482885372,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_2/eval_150ep_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 6.534565825267291,
+        "sisdri_std": 0.05425368680008413,
+        "snri_mean": 7.970932374762659,
+        "snri_std": 0.04872232341814005,
+        "pesq_mean": 2.1067254734571015,
+        "pesq_std": 0.019749837526749844,
+        "stoi_mean": 0.8082076773685816,
+        "stoi_std": 0.002731691837638352,
+        "decay_mean": 34.63576087359444,
+        "decay_std": 1.1979024921285608,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.7079733497556715,
+            "snri": 7.832840567139135,
+            "pesq": 2.0685578600756234,
+            "stoi": 0.8082310723255175,
+            "decay": 34.66980512006147,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_2/eval_150ep_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.691024869954239,
+            "snri": 7.835861458530105,
+            "pesq": 2.05863603442953,
+            "stoi": 0.8082361209514051,
+            "decay": 35.0823671192532,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_2/eval_150ep_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.454519288209965,
+            "snri": 7.70405483419013,
+            "pesq": 2.023742855324293,
+            "stoi": 0.8027254121324623,
+            "decay": 33.48874720259209,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_2/eval_150ep_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 6.617839169306625,
+        "sisdri_std": 0.11569168916554422,
+        "snri_mean": 7.790918953286457,
+        "snri_std": 0.061434587630447235,
+        "pesq_mean": 2.0503122499431488,
+        "pesq_std": 0.01921909126965905,
+        "stoi_mean": 0.8063975351364615,
+        "stoi_std": 0.0025965838954970077,
+        "decay_mean": 34.41363981396892,
+        "decay_std": 0.6753377464789302,
+        "n_seeds": 3
+      },
+      "aperture_cm": 10.5,
+      "regime": "static"
+    },
+    "F0_3": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 7.030239617091784,
+            "snri": 8.322943301304527,
+            "pesq": 2.2121800037695727,
+            "stoi": 0.8250525610206741,
+            "decay": 37.92178307496034,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_3/eval_150ep_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.111486808378335,
+            "snri": 8.267596666585614,
+            "pesq": 2.1932185145286103,
+            "stoi": 0.8240882152817395,
+            "decay": 39.41168689727783,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_3/eval_150ep_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.2403789357216715,
+            "snri": 8.418220484110922,
+            "pesq": 2.1705031469692146,
+            "stoi": 0.8232341323646216,
+            "decay": 36.54269499034551,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_3/eval_150ep_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 7.127368453730597,
+        "sisdri_std": 0.0865209157867993,
+        "snri_mean": 8.336253484000354,
+        "snri_std": 0.062208007651863746,
+        "pesq_mean": 2.191967221755799,
+        "pesq_std": 0.01703749587218056,
+        "stoi_mean": 0.8241249695556784,
+        "stoi_std": 0.0007428251708972689,
+        "decay_mean": 37.958721654194555,
+        "decay_std": 1.1715522422517552,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.921978481974023,
+            "snri": 7.963105360071162,
+            "pesq": 2.1096675179708844,
+            "stoi": 0.8156307042015966,
+            "decay": 37.26614763930037,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_3/eval_150ep_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.027467870511468,
+            "snri": 8.061724563287557,
+            "pesq": 2.1068132380066387,
+            "stoi": 0.8172406899705636,
+            "decay": 38.82564843422398,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_3/eval_150ep_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.92402517904929,
+            "snri": 7.98221532558447,
+            "pesq": 2.06748564272481,
+            "stoi": 0.8133196586001267,
+            "decay": 36.358456928605975,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_3/eval_150ep_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 6.957823843844928,
+        "sisdri_std": 0.0492528515585773,
+        "snri_mean": 8.002348416314396,
+        "snri_std": 0.04270396404327312,
+        "pesq_mean": 2.094655466234111,
+        "pesq_std": 0.019247271852975294,
+        "stoi_mean": 0.8153970175907622,
+        "stoi_std": 0.0016092604566591295,
+        "decay_mean": 37.48341766737678,
+        "decay_std": 1.0188762372253233,
+        "n_seeds": 3
+      },
+      "aperture_cm": 17.5,
+      "regime": "static"
+    },
+    "F0_4": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 7.844550191373124,
+            "snri": 8.802486639777046,
+            "pesq": 2.3094667839682264,
+            "stoi": 0.8441182620538686,
+            "decay": 36.61312204080301,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_4/eval_150ep_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.845944750660411,
+            "snri": 8.801225512626525,
+            "pesq": 2.2937459175290957,
+            "stoi": 0.8417019082351554,
+            "decay": 37.742248408732564,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_4/eval_150ep_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.549718467512991,
+            "snri": 8.680238119232545,
+            "pesq": 2.230794606770215,
+            "stoi": 0.8334474741280292,
+            "decay": 35.56729660420059,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_4/eval_150ep_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 7.746737803182175,
+        "sisdri_std": 0.1393148715908116,
+        "snri_mean": 8.761316757212038,
+        "snri_std": 0.05733356645037751,
+        "pesq_mean": 2.278002436089179,
+        "pesq_std": 0.03399235965287475,
+        "stoi_mean": 0.839755881472351,
+        "stoi_std": 0.004568493103910973,
+        "decay_mean": 36.64088901791205,
+        "decay_std": 0.8881374112048769,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 7.5643877353982765,
+            "snri": 8.452006720129338,
+            "pesq": 2.1746927882241702,
+            "stoi": 0.8307499150803869,
+            "decay": 37.1319756951776,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_4/eval_150ep_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.425668240666024,
+            "snri": 8.320042423230765,
+            "pesq": 2.1629220358628043,
+            "stoi": 0.8290815401276986,
+            "decay": 37.89083294772277,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_4/eval_150ep_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.360467365210939,
+            "snri": 8.283095455680053,
+            "pesq": 2.122994856185505,
+            "stoi": 0.8271339926919833,
+            "decay": 34.714688593252546,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F0_4/eval_150ep_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 7.450174447091747,
+        "sisdri_std": 0.08503448304215691,
+        "snri_mean": 8.351714866346718,
+        "snri_std": 0.07250338637684028,
+        "pesq_mean": 2.1535365600908265,
+        "pesq_std": 0.022124412020336257,
+        "stoi_mean": 0.8289884826333562,
+        "stoi_std": 0.001477659963744371,
+        "decay_mean": 36.57916574538431,
+        "decay_std": 1.354294987696826,
+        "n_seeds": 3
+      },
+      "aperture_cm": 24.5,
+      "regime": "static"
+    },
+    "E1_tiny_0p5cm": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 4.211371515381499,
+            "snri": 6.5283579547099535,
+            "pesq": 1.9680797071485852,
+            "stoi": 0.7746394532708633,
+            "decay": 30.10098061323865,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_0p5cm/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 4.989033540426674,
+            "snri": 6.865914560108229,
+            "pesq": 1.9851374929234133,
+            "stoi": 0.7856500342034994,
+            "decay": 30.382704172378933,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_0p5cm/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 5.15055320343146,
+            "snri": 6.887124074021211,
+            "pesq": 1.979162648824545,
+            "stoi": 0.7814484499145434,
+            "decay": 29.482487983703614,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_0p5cm/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 4.783652753079878,
+        "sisdri_std": 0.41000122898229296,
+        "snri_mean": 6.760465529613132,
+        "snri_std": 0.1643530866066145,
+        "pesq_mean": 1.9774599496321812,
+        "pesq_std": 0.00706712587924965,
+        "stoi_mean": 0.7805793124629687,
+        "stoi_std": 0.004536869188535946,
+        "decay_mean": 29.988724256440396,
+        "decay_std": 0.3759861822101905,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 4.936455718709413,
+            "snri": 6.674139987355118,
+            "pesq": 1.979185733701101,
+            "stoi": 0.7845293196034664,
+            "decay": 30.447865673523843,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_0p5cm/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 5.3064496080019445,
+            "snri": 6.937900563785218,
+            "pesq": 1.9909524239817826,
+            "stoi": 0.7885651107592668,
+            "decay": 30.420106371583422,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_0p5cm/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 5.119266706429995,
+            "snri": 6.867133614787688,
+            "pesq": 1.9709858558728144,
+            "stoi": 0.7851802538266907,
+            "decay": 29.18426834651402,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_0p5cm/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 5.120724011047118,
+        "sisdri_std": 0.15105288771600003,
+        "snri_mean": 6.826391388642674,
+        "snri_std": 0.11146705690658319,
+        "pesq_mean": 1.9803746711852328,
+        "pesq_std": 0.008194556720506483,
+        "stoi_mean": 0.7860915613964746,
+        "stoi_std": 0.001769136075107176,
+        "decay_mean": 30.017413463873762,
+        "decay_std": 0.5892315530396846,
+        "n_seeds": 3
+      },
+      "aperture_cm": 0.5,
+      "regime": "dynamic"
+    },
+    "E1_tiny_1p0cm": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.305954893460223,
+            "snri": 6.988589092388138,
+            "pesq": 2.0073236869209996,
+            "stoi": 0.7857283527363912,
+            "decay": 30.994152614448076,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_1p0cm/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 5.68904880355062,
+            "snri": 7.231946480751772,
+            "pesq": 1.9941835695495957,
+            "stoi": 0.7892238590084188,
+            "decay": 32.27971934185408,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_1p0cm/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 5.790138423557465,
+            "snri": 7.319411024634655,
+            "pesq": 2.0065713651363666,
+            "stoi": 0.7901227732232274,
+            "decay": 31.283828078678678,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_1p0cm/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 5.59504737352277,
+        "sisdri_std": 0.2085435595422333,
+        "snri_mean": 7.1799821992581885,
+        "snri_std": 0.13996666895416693,
+        "pesq_mean": 2.002692873868987,
+        "pesq_std": 0.006024820440860751,
+        "stoi_mean": 0.7883583283226793,
+        "stoi_std": 0.001895536930045468,
+        "decay_mean": 31.519233344993612,
+        "decay_std": 0.5505949401692388,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.7904111452638105,
+            "snri": 7.141919927210837,
+            "pesq": 2.0070077103077915,
+            "stoi": 0.7955305654443613,
+            "decay": 31.397256588306593,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_1p0cm/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 5.8748676017133405,
+            "snri": 7.155410840717045,
+            "pesq": 1.9890910271319844,
+            "stoi": 0.7940881419325257,
+            "decay": 31.855172822957705,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_1p0cm/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.013712996221505,
+            "snri": 7.402257540134284,
+            "pesq": 2.00502335530061,
+            "stoi": 0.7981724932817202,
+            "decay": 31.228871893201557,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_1p0cm/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 5.892997247732886,
+        "sisdri_std": 0.09205955394518132,
+        "snri_mean": 7.233196102687388,
+        "snri_std": 0.11967129539009713,
+        "pesq_mean": 2.000374030913462,
+        "pesq_std": 0.008019311979975111,
+        "stoi_mean": 0.7959304002195356,
+        "stoi_std": 0.0016912288178512552,
+        "decay_mean": 31.49376710148862,
+        "decay_std": 0.26463676113917267,
+        "n_seeds": 3
+      },
+      "aperture_cm": 1.0,
+      "regime": "dynamic"
+    },
+    "E1_tiny_2p0cm": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 5.914354001670759,
+            "snri": 7.581750793956299,
+            "pesq": 2.087605227649845,
+            "stoi": 0.8010595335165076,
+            "decay": 32.65990521830897,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_2p0cm/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 5.9949955986052155,
+            "snri": 7.605221320557852,
+            "pesq": 2.050436944550101,
+            "stoi": 0.7977848178840165,
+            "decay": 33.41698237905475,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_2p0cm/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.209046097833377,
+            "snri": 7.638272224588749,
+            "pesq": 2.0408659008833077,
+            "stoi": 0.8015665788626991,
+            "decay": 32.77014292035784,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_2p0cm/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 6.039465232703116,
+        "sisdri_std": 0.12434902265473136,
+        "snri_mean": 7.608414779700968,
+        "snri_std": 0.02318500472516329,
+        "pesq_mean": 2.0596360243610845,
+        "pesq_std": 0.020159505097660912,
+        "stoi_mean": 0.8001369767544076,
+        "stoi_std": 0.0016760593186487304,
+        "decay_mean": 32.94901017257386,
+        "decay_std": 0.33395266856966727,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.379749823276841,
+            "snri": 7.6139229975629465,
+            "pesq": 2.0739177157918673,
+            "stoi": 0.807732162560772,
+            "decay": 32.09655522880666,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_2p0cm/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.568527029089641,
+            "snri": 7.752689062355112,
+            "pesq": 2.058524601264801,
+            "stoi": 0.8096202949419361,
+            "decay": 33.66796112875653,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_2p0cm/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.584982445240021,
+            "snri": 7.821446713759349,
+            "pesq": 2.0563681147648736,
+            "stoi": 0.8090460180740547,
+            "decay": 31.84831045150757,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_tiny_2p0cm/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 6.511086432535502,
+        "sisdri_std": 0.09311166729199244,
+        "snri_mean": 7.729352924559136,
+        "snri_std": 0.08631320753092918,
+        "pesq_mean": 2.0629368106071806,
+        "pesq_std": 0.007814423310451958,
+        "stoi_mean": 0.8087994918589209,
+        "stoi_std": 0.0007902920781843015,
+        "decay_mean": 32.537608936356925,
+        "decay_std": 0.8056791861574619,
+        "n_seeds": 3
+      },
+      "aperture_cm": 2.0,
+      "regime": "dynamic"
+    },
+    "E1": {
+      "static": {
+        "seeds": {
+          "seed2027": {
+            "sisdri": 5.827737659261566,
+            "snri": 7.540885053723366,
+            "pesq": 2.0513474404538026,
+            "stoi": 0.7915906071355867,
+            "decay": 39.68389214562408,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 5.991842425197636,
+            "snri": 7.702881830570712,
+            "pesq": 2.0235689205860874,
+            "stoi": 0.7874252891120649,
+            "decay": 37.28235747221577,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 5.909790042229601,
+        "sisdri_std": 0.08205238296803508,
+        "snri_mean": 7.621883442147039,
+        "snri_std": 0.08099838842367335,
+        "pesq_mean": 2.0374581805199448,
+        "pesq_std": 0.01388925993385759,
+        "stoi_mean": 0.7895079481238259,
+        "stoi_std": 0.0020826590117609123,
+        "decay_mean": 38.483124808919925,
+        "decay_std": 1.2007673367041534,
+        "n_seeds": 2
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.274987483310556,
+            "snri": 7.715239579441666,
+            "pesq": 2.0764230252027156,
+            "stoi": 0.8000563126018935,
+            "decay": 39.89762984095393,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.07158583484784,
+            "snri": 7.627187634682765,
+            "pesq": 2.048350471632404,
+            "stoi": 0.8006149437955435,
+            "decay": 38.99851511534765,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.16404911597752,
+            "snri": 7.702625969316617,
+            "pesq": 2.034949168699597,
+            "stoi": 0.7979129538457914,
+            "decay": 37.77668648372496,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 6.170207478045306,
+        "sisdri_std": 0.08315247728061992,
+        "snri_mean": 7.6816843944803495,
+        "snri_std": 0.03887757203858767,
+        "pesq_mean": 2.0532408885115725,
+        "pesq_std": 0.017281152088317823,
+        "stoi_mean": 0.7995280700810762,
+        "stoi_std": 0.0011646079577093621,
+        "decay_mean": 38.89094381334218,
+        "decay_std": 0.8692061013379938,
+        "n_seeds": 3
+      },
+      "aperture_cm": 3.5,
+      "regime": "dynamic"
+    },
+    "E1_m0m2": {
+      "static": {
+        "seeds": {}
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.9713365676431645,
+            "snri": 8.135119357834691,
+            "pesq": 2.1561997174501775,
+            "stoi": 0.8176609308574012,
+            "decay": 38.87168295175822,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m0m2/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.0178830860037165,
+            "snri": 8.216447507075475,
+            "pesq": 2.146770820683396,
+            "stoi": 0.8205182374219906,
+            "decay": 39.04560741842308,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m0m2/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.014166590179507,
+            "snri": 8.18816305122791,
+            "pesq": 2.119351156807821,
+            "stoi": 0.8171469523295279,
+            "decay": 36.776204222199546,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m0m2/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 7.001128747942129,
+        "sisdri_std": 0.0211208205416262,
+        "snri_mean": 8.179909972046026,
+        "snri_std": 0.033711046178957045,
+        "pesq_mean": 2.1407738983137983,
+        "pesq_std": 0.015629596151395895,
+        "stoi_mean": 0.8184420402029732,
+        "stoi_std": 0.0014830126209780339,
+        "decay_mean": 38.231164864126946,
+        "decay_std": 1.0312598386422027,
+        "n_seeds": 3
+      },
+      "aperture_cm": 7.0,
+      "regime": "dynamic"
+    },
+    "E1_m2m5": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.704324268910481,
+            "snri": 8.056605375119146,
+            "pesq": 2.137567388421592,
+            "stoi": 0.8136041160209716,
+            "decay": 36.32374670698836,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m2m5/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.6685835365862065,
+            "snri": 8.017082193361489,
+            "pesq": 2.1122976599937195,
+            "stoi": 0.8114965022913097,
+            "decay": 36.81199421456637,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m2m5/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.674646572873497,
+            "snri": 8.051702198541127,
+            "pesq": 2.09313895942968,
+            "stoi": 0.8096450773384095,
+            "decay": 35.346676931215846,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m2m5/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 6.682518126123395,
+        "sisdri_std": 0.01561667911120127,
+        "snri_mean": 8.041796589007255,
+        "snri_std": 0.017589983877960524,
+        "pesq_mean": 2.114334669281664,
+        "pesq_std": 0.018194933008976663,
+        "stoi_mean": 0.8115818985502302,
+        "stoi_std": 0.0016173983663657645,
+        "decay_mean": 36.160805950923525,
+        "decay_std": 0.6092076562835116,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 7.270814978289997,
+            "snri": 8.268957686477872,
+            "pesq": 2.149784296885066,
+            "stoi": 0.8247436641423334,
+            "decay": 36.114511509915374,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m2m5/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.215031017251255,
+            "snri": 8.210353356225568,
+            "pesq": 2.125587285021363,
+            "stoi": 0.8254086806696717,
+            "decay": 36.69299440906096,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m2m5/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.047784892745339,
+            "snri": 8.080011949170984,
+            "pesq": 2.0874939249196185,
+            "stoi": 0.820416400305023,
+            "decay": 35.90266610294408,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m2m5/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 7.177876962762197,
+        "sisdri_std": 0.09476610712079962,
+        "snri_mean": 8.186440997291475,
+        "snri_std": 0.0789682366269525,
+        "pesq_mean": 2.120955168942016,
+        "pesq_std": 0.025640007597864906,
+        "stoi_mean": 0.8235229150390094,
+        "stoi_std": 0.00221335146926763,
+        "decay_mean": 36.236724007306805,
+        "decay_std": 0.33402258282076336,
+        "n_seeds": 3
+      },
+      "aperture_cm": 10.5,
+      "regime": "dynamic"
+    },
+    "E1_m1m6": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.936069027784614,
+            "snri": 8.178651976084959,
+            "pesq": 2.142820337901766,
+            "stoi": 0.8160701309448277,
+            "decay": 36.24201794071598,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m1m6/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 6.846787139522354,
+            "snri": 8.093983801729282,
+            "pesq": 2.1187955663178637,
+            "stoi": 0.8150830099363842,
+            "decay": 37.44245795489044,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m1m6/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 6.794613056044331,
+            "snri": 8.116690991121695,
+            "pesq": 2.095295193363038,
+            "stoi": 0.8107357449072259,
+            "decay": 35.47154275254707,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m1m6/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 6.8591564077837655,
+        "sisdri_std": 0.05840774539527591,
+        "snri_mean": 8.129775589645313,
+        "snri_std": 0.035782490840018534,
+        "pesq_mean": 2.118970365860889,
+        "pesq_std": 0.019402452714660012,
+        "stoi_mean": 0.8139629619294793,
+        "stoi_std": 0.002317297168810982,
+        "decay_mean": 36.3853395493845,
+        "decay_std": 0.810979858500629,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 7.28125370071567,
+            "snri": 8.220497282727369,
+            "pesq": 2.129430935121905,
+            "stoi": 0.8259374928238211,
+            "decay": 36.11832938036761,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m1m6/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.2557662552932864,
+            "snri": 8.210271603480598,
+            "pesq": 2.1218949479677045,
+            "stoi": 0.8265973489529884,
+            "decay": 37.03274342649608,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m1m6/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.34295156215309,
+            "snri": 8.262675169046501,
+            "pesq": 2.106254620654138,
+            "stoi": 0.8262939664982922,
+            "decay": 35.69153116204146,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m1m6/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 7.293323839387348,
+        "sisdri_std": 0.036602236896349,
+        "snri_mean": 8.231148018418155,
+        "snri_std": 0.02268056508806957,
+        "pesq_mean": 2.1191935012479157,
+        "pesq_std": 0.009652590286622438,
+        "stoi_mean": 0.826276269425034,
+        "stoi_std": 0.00026967562935416355,
+        "decay_mean": 36.28086798963505,
+        "decay_std": 0.5594799276755875,
+        "n_seeds": 3
+      },
+      "aperture_cm": 17.5,
+      "regime": "dynamic"
+    },
+    "E1_m0m7": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 6.978637068793513,
+            "snri": 8.380057265107958,
+            "pesq": 2.213413365777286,
+            "stoi": 0.8247274630258631,
+            "decay": 39.143793867873,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m0m7/eval_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.102577237403776,
+            "snri": 8.414411201867722,
+            "pesq": 2.1857431844036577,
+            "stoi": 0.8231296329121506,
+            "decay": 40.548695690693705,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m0m7/eval_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.074787118156022,
+            "snri": 8.403027167560857,
+            "pesq": 2.1553139396763723,
+            "stoi": 0.8226914564060888,
+            "decay": 38.35025550588707,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m0m7/eval_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 7.052000474784436,
+        "sisdri_std": 0.05310188123405129,
+        "snri_mean": 8.399165211512178,
+        "snri_std": 0.014288323230641019,
+        "pesq_mean": 2.184823496619105,
+        "pesq_std": 0.02372790477517516,
+        "stoi_mean": 0.8235161841147008,
+        "stoi_std": 0.0008749846143736802,
+        "decay_mean": 39.34758168815126,
+        "decay_std": 0.909003820422291,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 7.5636273796769276,
+            "snri": 8.503943758568484,
+            "pesq": 2.1954310984089633,
+            "stoi": 0.8343145211101476,
+            "decay": 40.72843348586166,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m0m7/eval_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.561607915172168,
+            "snri": 8.493988306106141,
+            "pesq": 2.1915788466130794,
+            "stoi": 0.8344959769945299,
+            "decay": 40.81474886297836,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m0m7/eval_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.491060962553053,
+            "snri": 8.453749103648217,
+            "pesq": 2.1559809821825873,
+            "stoi": 0.8316531473043062,
+            "decay": 38.900014257155405,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/E1_m0m7/eval_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 7.538765419134049,
+        "sisdri_std": 0.033742218287951105,
+        "snri_mean": 8.483893722774281,
+        "snri_std": 0.021699482407407315,
+        "pesq_mean": 2.180996975734877,
+        "pesq_std": 0.017758752040066737,
+        "stoi_mean": 0.8334878818029946,
+        "stoi_std": 0.001299466446918953,
+        "decay_mean": 40.14773220199847,
+        "decay_std": 0.8829732493094984,
+        "n_seeds": 3
+      },
+      "aperture_cm": 24.5,
+      "regime": "dynamic"
+    },
+    "F1_4": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 9.735277460432838,
+            "snri": 10.328038119662112,
+            "pesq": 2.61372605488933,
+            "stoi": 0.8857055944056285,
+            "decay": 46.426258281902506,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F1_4/eval_150ep_seed43_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 9.563415168848739,
+            "snri": 10.217781767180648,
+            "pesq": 2.5753816955852655,
+            "stoi": 0.8797440692833361,
+            "decay": 44.96961145098683,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F1_4/eval_150ep_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 9.567944835085388,
+            "snri": 10.240703775886367,
+            "pesq": 2.5396354493744875,
+            "stoi": 0.8780359577008267,
+            "decay": 45.62954797910128,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F1_4/eval_150ep_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 9.62221248812232,
+        "sisdri_std": 0.0799703921950172,
+        "snri_mean": 10.262174554243042,
+        "snri_std": 0.04750341431981735,
+        "pesq_mean": 2.576247733283028,
+        "pesq_std": 0.030253561469238285,
+        "stoi_mean": 0.881161873796597,
+        "stoi_std": 0.0032877002118277244,
+        "decay_mean": 45.67513923733021,
+        "decay_std": 0.5955467625772365,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 9.510257480383991,
+            "snri": 10.090904288384868,
+            "pesq": 2.5337163049063047,
+            "stoi": 0.8779489790019187,
+            "decay": 45.61697301492319,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F1_4/eval_150ep_seed43_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 9.356510032282124,
+            "snri": 9.972881356753398,
+            "pesq": 2.5101511710270623,
+            "stoi": 0.8755933919915224,
+            "decay": 45.02253857538405,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F1_4/eval_150ep_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 9.34297049282523,
+            "snri": 9.968436637785093,
+            "pesq": 2.4841834746004974,
+            "stoi": 0.8751454296374698,
+            "decay": 44.86170112742165,
+            "source": "/work/zhanghc/swm/Sound_Bubble/runs/syn_aperture/F1_4/eval_150ep_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 9.403246001830448,
+        "sisdri_std": 0.07587016185052685,
+        "snri_mean": 10.010740760974453,
+        "snri_std": 0.056713209671334364,
+        "pesq_mean": 2.5093503168446216,
+        "pesq_std": 0.020229620940461317,
+        "stoi_mean": 0.8762292668769703,
+        "stoi_std": 0.001229695060352503,
+        "decay_mean": 45.16707090590963,
+        "decay_std": 0.32483442134714585,
+        "n_seeds": 3
+      },
+      "aperture_cm": 24.5,
+      "regime": "static_8mic"
+    },
+    "ft_e1_m0m7_static": {
+      "static": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 7.701860294885364,
+            "snri": 8.743206794115379,
+            "pesq": 2.2735821882645406,
+            "stoi": 0.840513587627664,
+            "decay": 38.670550174541305,
+            "source": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/e1_m0m7_ft_static/eval_static/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.847612103313253,
+            "snri": 8.810087723135492,
+            "pesq": 2.256094391459163,
+            "stoi": 0.84138767534238,
+            "decay": 39.32309578887324,
+            "source": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/e1_m0m7_ft_static/eval_paired_e0_seed2027_static/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.653878138471816,
+            "snri": 8.740424011734284,
+            "pesq": 2.2078920907201387,
+            "stoi": 0.8364567006098652,
+            "decay": 37.754275716109085,
+            "source": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/e1_m0m7_ft_static/eval_paired_e0_seed2028_static/summary.json"
+          }
+        },
+        "sisdri_mean": 7.734450178890145,
+        "sisdri_std": 0.08238036856711091,
+        "snri_mean": 8.764572842995051,
+        "snri_std": 0.032203925279321075,
+        "pesq_mean": 2.245856223481281,
+        "pesq_std": 0.027777836386896158,
+        "stoi_mean": 0.8394526545266364,
+        "stoi_std": 0.002148303553476078,
+        "decay_mean": 38.5826405598412,
+        "decay_std": 0.6434776248088564,
+        "n_seeds": 3
+      },
+      "dynamic": {
+        "seeds": {
+          "seed43": {
+            "sisdri": 7.9216009311411515,
+            "snri": 8.718620370889175,
+            "pesq": 2.214418793725467,
+            "stoi": 0.8411472631767642,
+            "decay": 39.136228727506804,
+            "source": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/e1_m0m7_ft_static/eval_dynamic/summary.json"
+          },
+          "seed2027": {
+            "sisdri": 7.86326705430496,
+            "snri": 8.670836418638915,
+            "pesq": 2.2050185793209223,
+            "stoi": 0.8406507531175706,
+            "decay": 40.110557641350916,
+            "source": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/e1_m0m7_ft_static/eval_paired_e0_seed2027_dynamic/summary.json"
+          },
+          "seed2028": {
+            "sisdri": 7.784605233312018,
+            "snri": 8.625824241463198,
+            "pesq": 2.1736248093642954,
+            "stoi": 0.8373092506096084,
+            "decay": 37.33593733186667,
+            "source": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/e1_m0m7_ft_static/eval_paired_e0_seed2028_dynamic/summary.json"
+          }
+        },
+        "sisdri_mean": 7.856491072919376,
+        "sisdri_std": 0.0561331200434952,
+        "snri_mean": 8.671760343663763,
+        "snri_std": 0.037889494033740985,
+        "pesq_mean": 2.1976873941368944,
+        "pesq_std": 0.01744222839675318,
+        "stoi_mean": 0.8397024223013144,
+        "stoi_std": 0.001704324620723708,
+        "decay_mean": 38.860907900241465,
+        "decay_std": 1.149342024492034,
+        "n_seeds": 3
+      },
+      "aperture_cm": 24.5,
+      "regime": "dyn_to_static_ft"
+    }
+  },
+  "ood_fast_yaw_decay": {
+    "F0_4": {
+      "n_samples": 300,
+      "n_without_target": 300,
+      "decay_mean": 32.16203049341838,
+      "source": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/eval_ood_F0_4/summary.json"
+    },
+    "E1_m0m7": {
+      "n_samples": 300,
+      "n_without_target": 300,
+      "decay_mean": 34.960292145411174,
+      "source": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/eval_ood_E1_m0m7/summary.json"
+    },
+    "ft_static": {
+      "n_samples": 300,
+      "n_without_target": 300,
+      "decay_mean": 34.204484904607135,
+      "source": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/eval_ood_ft_static/summary.json"
+    }
+  },
+  "ft_val_curve": [
+    {
+      "epoch": 97,
+      "val_snri": 8.85,
+      "val_sisdri": 7.91
+    },
+    {
+      "epoch": 98,
+      "val_snri": 8.93,
+      "val_sisdri": 7.94
+    },
+    {
+      "epoch": 99,
+      "val_snri": 8.97,
+      "val_sisdri": 8.05
+    },
+    {
+      "epoch": 100,
+      "val_snri": 8.92,
+      "val_sisdri": 8.09
+    },
+    {
+      "epoch": 101,
+      "val_snri": 9.04,
+      "val_sisdri": 8.13
+    },
+    {
+      "epoch": 102,
+      "val_snri": 8.92,
+      "val_sisdri": 7.84
+    },
+    {
+      "epoch": 103,
+      "val_snri": 9.0,
+      "val_sisdri": 7.92
+    },
+    {
+      "epoch": 104,
+      "val_snri": 9.1,
+      "val_sisdri": 8.12
+    },
+    {
+      "epoch": 105,
+      "val_snri": 9.08,
+      "val_sisdri": 8.06
+    },
+    {
+      "epoch": 106,
+      "val_snri": 9.12,
+      "val_sisdri": 8.12
+    },
+    {
+      "epoch": 107,
+      "val_snri": 9.09,
+      "val_sisdri": 8.09
+    },
+    {
+      "epoch": 108,
+      "val_snri": 9.02,
+      "val_sisdri": 7.86
+    },
+    {
+      "epoch": 109,
+      "val_snri": 9.09,
+      "val_sisdri": 7.94
+    },
+    {
+      "epoch": 110,
+      "val_snri": 9.0,
+      "val_sisdri": 7.8
+    },
+    {
+      "epoch": 111,
+      "val_snri": 9.01,
+      "val_sisdri": 7.82
+    }
+  ],
+  "step0_oracle_derotation": {
+    "model": "F0_4 (24.5 cm, static-trained, seed43)",
+    "n_valid_samples": 165,
+    "n_pure_motion": 1,
+    "f_alias_hz": 700.0,
+    "conditions": {
+      "A_none": {
+        "all_mean": 7.569,
+        "all_med": 7.989,
+        "delta_vs_A": 0.0
+      },
+      "B_full": {
+        "all_mean": 5.136,
+        "all_med": 5.463,
+        "delta_vs_A": -2.433
+      },
+      "C_hf": {
+        "all_mean": 6.495,
+        "all_med": 6.434,
+        "delta_vs_A": -1.074
+      },
+      "D_lf": {
+        "all_mean": 6.205,
+        "all_med": 6.165,
+        "delta_vs_A": -1.364
+      }
+    },
+    "source": "/work/zhanghc/swm/PhaseWrap_Bubble/scripts/step0_oracle_derotate.py"
+  },
+  "pure_motion_and_physics": {
+    "n_pure_motion": 217,
+    "radial_filter": "|delta_d| <= 0.05 m",
+    "n_physics_utterances": 667,
+    "apertures": {
+      "3.5": {
+        "model": "F0_1",
+        "f_alias_hz": 4900,
+        "delta_phi_4khz_rad": 1.02,
+        "drift_scale": 1.0,
+        "stft_ipd_jump_0p7_4khz": -0.0039,
+        "pure_motion_med_db": 0.06
+      },
+      "10.5": {
+        "model": "F0_2",
+        "f_alias_hz": 1633,
+        "delta_phi_4khz_rad": 3.05,
+        "drift_scale": 3.0,
+        "stft_ipd_jump_0p7_4khz": -0.0003,
+        "pure_motion_med_db": -0.09
+      },
+      "17.5": {
+        "model": "F0_3",
+        "f_alias_hz": 980,
+        "delta_phi_4khz_rad": 5.08,
+        "drift_scale": 5.0,
+        "stft_ipd_jump_0p7_4khz": 0.0024,
+        "pure_motion_med_db": -0.53
+      },
+      "24.5": {
+        "model": "F0_4",
+        "f_alias_hz": 700,
+        "delta_phi_4khz_rad": 7.11,
+        "drift_scale": 6.99,
+        "stft_ipd_jump_0p7_4khz": 0.0015,
+        "pure_motion_med_db": -0.49
+      }
+    },
+    "source": "research-wiki/claims/claim-aperture-phase-wrapping-cliff.md & research-wiki/experiments/exp-phase-drift-physics.md"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "project_name": "syn_aperture",
+  "pl_logger": "src.hl_modules.distance_based_hl_module.DistanceBasedLogger",
+  "pl_module": "src.hl_modules.distance_based_hl_module.PLModule",
+  "pl_module_args": {
+    "metrics": [
+      "snr_i",
+      "si_snr_i",
+      "si_sdr_i"
+    ],
+    "model": "src.models.tfgridnet_realtime_clean_optim.net.Net",
+    "model_params": {
+      "stft_chunk_size": 192,
+      "stft_pad_size": 96,
+      "num_ch": 2,
+      "D": 32,
+      "L": 4,
+      "I": 1,
+      "J": 1,
+      "B": 6,
+      "H": 64,
+      "E": 2,
+      "local_atten_len": 100,
+      "use_attn": false,
+      "lookahead": true,
+      "chunk_causal": true,
+      "use_first_ln": true,
+      "merge_method": "early_cat",
+      "conv_lstm": false
+    },
+    "samples_per_speaker_number": 5,
+    "optimizer": "torch.optim.Adam",
+    "optimizer_params": {
+      "lr": 0.0002
+    },
+    "loss": "src.losses.SNRLP.SNRLPLoss",
+    "loss_params": {
+      "snr_loss_name": "snr",
+      "neg_weight": 100
+    },
+    "scheduler": "torch.optim.lr_scheduler.ReduceLROnPlateau",
+    "scheduler_params": {
+      "mode": "min",
+      "patience": 8,
+      "factor": 0.5,
+      "min_lr": 1e-06
+    },
+    "sr": 24000,
+    "grad_clip": 1,
+    "init_ckpt": null
+  },
+  "train_dataset": "src.datasets.syn_aperture_dataset.Dataset",
+  "train_data_args": {
+    "dataset_dirs": [
+      {
+        "path": "/work/zhanghc/swm/Sound_Bubble/aaa_simulated_data/paired_e0/static/train",
+        "max_samples": 10000
+      }
+    ],
+    "sr": 24000,
+    "mic_indices": [
+      0,
+      7
+    ],
+    "reference_mic": 0,
+    "radius_m": 1.0,
+    "stft_chunk_size": 192
+  },
+  "val_dataset": "src.datasets.syn_aperture_dataset.Dataset",
+  "val_data_args": {
+    "dataset_dirs": [
+      {
+        "path": "/work/zhanghc/swm/Sound_Bubble/aaa_simulated_data/paired_e0/static/val",
+        "max_samples": 1000
+      }
+    ],
+    "sr": 24000,
+    "mic_indices": [
+      0,
+      7
+    ],
+    "reference_mic": 0,
+    "radius_m": 1.0,
+    "stft_chunk_size": 192
+  },
+  "epochs": 15,
+  "batch_size": 20,
+  "eval_batch_size": 20,
+  "num_workers": 16,
+  "init_ckpt": "/work/zhanghc/swm/PhaseWrap_Bubble/runs/e1_m0m7_ft_static/checkpoints/init_e1_m0m7_backup.pt"
+}

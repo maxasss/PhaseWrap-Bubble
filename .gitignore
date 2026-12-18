@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+*.log
+runs/
+eval_out/
+sim_data/
+.vscode/
+.idea/
