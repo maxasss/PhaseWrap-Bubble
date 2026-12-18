@@ -3,7 +3,7 @@
 Official code and pretrained model checkpoint for:
 
 > **Overcoming Aperture-Driven Motion Degradation in Causal Near-Field Sound Bubbles**  
-> Linda Sun (`xxxschool`, `sunwm@bupt.edu.cn`)
+> Weiman Sun (Beijing University of Posts and Telecommunications, `sunwm@bupt.edu.cn`)
 
 *(This package contains only the model/training/evaluation/diagnostic source code, configs, verified evaluation metrics, and the trained `Dyn→Stat (Ours)` checkpoint — datasets and the room acoustics simulator are intentionally excluded.)*
 
